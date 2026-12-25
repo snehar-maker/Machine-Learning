@@ -40,4 +40,4 @@ F1-score.
 80% Training and 20% Testing.
 
 ## Status
-Part 1 – Data and EDA completed.
+Part 1 – Data and EDA completed.    
